@@ -34,24 +34,26 @@
    "lang": "it",
    "name": "Italiano",
    "dir": "ltr",
-   "packVersion": 1,
+   "packVersion": 2,
    "packSchema": 1,
    "minApp": "1.2.0",
    "coverage": 0.907,
-   "tag": "apexkids-it-1",
+   "lines": 5740,
+   "clips": 1637,
+   "tag": "apexkids-it-2",
    "assets": {
     "manifest": {
-     "name": "apexkids-it-1.json",
-     "size": 146205,
-     "sha256": "0cb7567ea2caade95f541b1da9196a47d59b29684fce95394d507ab98937e49f"
+     "name": "apexkids-it-2.json",
+     "size": 352357,
+     "sha256": "2799f593b08a0e93ac62189c08ec15513dc762abe5131860e4b5b50d48ff5840"
     },
     "opus": {
-     "name": "apexkids-it-1.opus.bin",
+     "name": "apexkids-it-2.opus.bin",
      "size": 12170219,
      "sha256": "1989fdaaee269046a1fcec5f620dc5f2c442784311f09b65e0aa837fc4f25766"
     },
     "m4a": {
-     "name": "apexkids-it-1.m4a.bin",
+     "name": "apexkids-it-2.m4a.bin",
      "size": 18543800,
      "sha256": "f69a3f5029a751268555d166ea56120c0ad9f3c6c052d82227988de389e1cc77"
     }
