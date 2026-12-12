@@ -93,6 +93,36 @@
   },
   {
    "game": "apexkids",
+   "lang": "pt",
+   "name": "Português",
+   "dir": "ltr",
+   "packVersion": 1,
+   "packSchema": 1,
+   "minApp": "1.2.0",
+   "coverage": 0.939,
+   "lines": 5755,
+   "clips": 1728,
+   "tag": "apexkids-pt-1",
+   "assets": {
+    "manifest": {
+     "name": "apexkids-pt-1.json",
+     "size": 353677,
+     "sha256": "769251d4a2454c855ce05712b2a82da014dc24a21e00d92c8eb19e53e789e313"
+    },
+    "opus": {
+     "name": "apexkids-pt-1.opus.bin",
+     "size": 12343424,
+     "sha256": "7f8ff8d99ce695e199f45e4b01743576d6c41181363ec3eade6769cdf2a870fa"
+    },
+    "m4a": {
+     "name": "apexkids-pt-1.m4a.bin",
+     "size": 18850660,
+     "sha256": "8fe621fe4c9601aeb92378440c6164c7be63c34ed48bcbf621fd4fdef9258fd4"
+    }
+   }
+  },
+  {
+   "game": "apexkids",
    "lang": "tr",
    "name": "Türkçe",
    "dir": "ltr",
