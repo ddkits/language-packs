@@ -96,28 +96,28 @@
    "lang": "pt",
    "name": "Português",
    "dir": "ltr",
-   "packVersion": 1,
+   "packVersion": 2,
    "packSchema": 1,
    "minApp": "1.2.0",
-   "coverage": 0.939,
-   "lines": 5755,
-   "clips": 1728,
-   "tag": "apexkids-pt-1",
+   "coverage": 0.938,
+   "lines": 5756,
+   "clips": 1729,
+   "tag": "apexkids-pt-2",
    "assets": {
     "manifest": {
-     "name": "apexkids-pt-1.json",
-     "size": 353677,
-     "sha256": "769251d4a2454c855ce05712b2a82da014dc24a21e00d92c8eb19e53e789e313"
+     "name": "apexkids-pt-2.json",
+     "size": 353759,
+     "sha256": "be41f2d573e768cf8023be49212ee0437a3d5dda1084333f94f8a35b0210cac3"
     },
     "opus": {
-     "name": "apexkids-pt-1.opus.bin",
-     "size": 12343424,
-     "sha256": "7f8ff8d99ce695e199f45e4b01743576d6c41181363ec3eade6769cdf2a870fa"
+     "name": "apexkids-pt-2.opus.bin",
+     "size": 12348099,
+     "sha256": "d75060f8f87c3d7e0117592947e095a74ed953c73a5240877699d72b8906a8d4"
     },
     "m4a": {
-     "name": "apexkids-pt-1.m4a.bin",
-     "size": 18850660,
-     "sha256": "8fe621fe4c9601aeb92378440c6164c7be63c34ed48bcbf621fd4fdef9258fd4"
+     "name": "apexkids-pt-2.m4a.bin",
+     "size": 18858034,
+     "sha256": "ebd674d8ec2bfeb19e43a7a9bcba0980bedfb7c9133aaa5c64f17029c1762584"
     }
    }
   },
