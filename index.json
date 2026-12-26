@@ -3,6 +3,36 @@
  "packs": [
   {
    "game": "apexkids",
+   "lang": "ar",
+   "name": "العربية",
+   "dir": "rtl",
+   "packVersion": 1,
+   "packSchema": 1,
+   "minApp": "1.2.0",
+   "coverage": 0.88,
+   "lines": 5721,
+   "clips": 1675,
+   "tag": "apexkids-ar-1",
+   "assets": {
+    "manifest": {
+     "name": "apexkids-ar-1.json",
+     "size": 415051,
+     "sha256": "9614a398b55c00e7bf23c43acdc37177f425ca5261e4aed1ffc1245d87ff877b"
+    },
+    "opus": {
+     "name": "apexkids-ar-1.opus.bin",
+     "size": 14981681,
+     "sha256": "0d0167932159dd8c282018ce144441009843ba89ac0846af96ebc6ddde3317a9"
+    },
+    "m4a": {
+     "name": "apexkids-ar-1.m4a.bin",
+     "size": 22545376,
+     "sha256": "8ecfca3832d30f1e662d02b1610320aa441dc8334bd7061e800599e61d52e72d"
+    }
+   }
+  },
+  {
+   "game": "apexkids",
    "lang": "en",
    "name": "English",
    "dir": "ltr",
